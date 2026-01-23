@@ -14,16 +14,12 @@
  * limitations under the License.
  */
 
-import { createTranslationMessages } from '@backstage/core-plugin-api/alpha';
-import { userSettingsTranslationRef } from '@backstage/plugin-user-settings/alpha';
+import { createTranslationResource } from '@backstage/core-plugin-api/alpha';
+import { catalogReactTranslationRef } from '@backstage/plugin-catalog-react/alpha';
 
-const zh = createTranslationMessages({
-  ref: userSettingsTranslationRef,
-  full: false, // False means that this is a partial translation
-  messages: {
-    'languageToggle.title': '语言',
-    'languageToggle.select': '选择{{language}}',
+export const catalogReactTranslations = createTranslationResource({
+  ref: catalogReactTranslationRef,
+  translations: {
+    zh: () => import('./catalogReact-zh'),
   },
 });
-
-export default zh;

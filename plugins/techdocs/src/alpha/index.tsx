@@ -238,6 +238,9 @@ const techDocsNavItem = NavItemBlueprint.make({
 });
 
 /** @alpha */
+export { techdocsTranslationRef } from '../translation';
+
+/** @alpha */
 export default createFrontendPlugin({
   pluginId: 'techdocs',
   info: { packageJson: () => import('../../package.json') },

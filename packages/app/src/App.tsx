@@ -74,12 +74,48 @@ import {
 import { CustomizableHomePage } from './components/home/CustomizableHomePage';
 import { HomePage } from './components/home/HomePage';
 import { BuiThemerPage } from '@backstage/plugin-mui-to-bui';
-import { userSettingsTranslations } from './tranlations/userSettings';
+import { userSettingsTranslations } from './translations/userSettings';
+import { catalogTranslations } from './translations/catalog';
+import { scaffolderTranslations } from './translations/scaffolder';
+import { searchTranslations } from './translations/search';
+import { techdocsTranslations } from './translations/techdocs';
+import { notificationsTranslations } from './translations/notifications';
+import { coreComponentsTranslations } from './translations/coreComponents';
+import { homeTranslations } from './translations/home';
+import { orgTranslations } from './translations/org';
+import { apiDocsTranslations } from './translations/apiDocs';
+import { catalogImportTranslations } from './translations/catalogImport';
+import { catalogGraphTranslations } from './translations/catalogGraph';
+import { catalogReactTranslations } from './translations/catalogReact';
+import { scaffolderReactTranslations } from './translations/scaffolderReact';
+import { searchReactTranslations } from './translations/searchReact';
+import { kubernetesClusterTranslations } from './translations/kubernetesCluster';
+import { kubernetesTranslations } from './translations/kubernetes';
+import { appTranslations } from './translations/app';
 
 const app = createApp({
   __experimentalTranslations: {
     availableLanguages: ['en', 'zh'],
-    resources: [userSettingsTranslations],
+    resources: [
+      userSettingsTranslations,
+      catalogTranslations,
+      scaffolderTranslations,
+      searchTranslations,
+      techdocsTranslations,
+      notificationsTranslations,
+      coreComponentsTranslations,
+      homeTranslations,
+      orgTranslations,
+      apiDocsTranslations,
+      catalogImportTranslations,
+      catalogGraphTranslations,
+      catalogReactTranslations,
+      scaffolderReactTranslations,
+      searchReactTranslations,
+      kubernetesClusterTranslations,
+      kubernetesTranslations,
+      appTranslations,
+    ],
   },
   apis,
   icons: {
